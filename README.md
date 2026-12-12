@@ -1,18 +1,23 @@
+
 ![Profile banner](./flow-field.svg)
 
 ## Hi there 👋
 
-<!--
-**zoexshl/zoexshl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Université de Sherbrooke, interested in cybersecurity, computer graphics and intelligent systems.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td width="40%">
+      <a href="https://github.com/zoexshl/Purr">
+        <img src="https://raw.githubusercontent.com/zoexshl/Purr/main/assets/preview.png" alt="Purr Engine" width="350"/>
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/zoexshl/Purr">Purr Engine</a></h3>
+      <p>A custom 3D graphics engine featuring an interactive scene editor, keyframe animation and dynamic lighting.</p>
+      <p><code>C++17</code> <code>OpenGL</code> <code>GLSL</code> <code>ImGui</code></p>
+    </td>
+  </tr>
+</table>
