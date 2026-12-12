@@ -1,5 +1,5 @@
 
-![Profile banner](./flow-field.svg)
+![Profile banner](./flow-field.svg?v=2)
 
 ## Hi there 👋
 
