@@ -1,3 +1,5 @@
+![Profile banner](./flow-field-revised.svg)
+
 ## Hi there 👋
 
 <!--
